@@ -34,7 +34,10 @@
       display: inline-block;
       padding: 4px 12px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      color: #ffffff;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 13px;
       font-weight: 600;
       letter-spacing: 0.02em;
@@ -44,11 +47,12 @@
       margin: 0 0 8px;
       font-size: 30px;
       line-height: 1.2;
+      color: #ffffff;
     }
     header p {
       margin: 0 auto;
       max-width: 600px;
-      color: rgba(255, 255, 255, 0.85);
+      color: rgba(255, 255, 255, 0.88);
       font-size: 15px;
     }
     main {
@@ -58,7 +62,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 16px;
     }
     .card {
@@ -81,7 +85,7 @@
       color: var(--muted);
       font-size: 15px;
     }
-    .btn {
+    .btn, .btn:visited {
       display: inline-block;
       text-decoration: none;
       background: var(--blue);
@@ -92,15 +96,16 @@
       border-radius: 10px;
       text-align: center;
     }
-    .btn:hover { background: var(--blue-dark); }
+    .btn:hover { background: var(--blue-dark); color: #ffffff; }
     footer {
       text-align: center;
       color: var(--muted);
       font-size: 13px;
       margin-top: 28px;
+      overflow-wrap: anywhere;
     }
     footer a { color: var(--blue); text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
+    footer a:hover { color: var(--blue-dark); text-decoration: underline; }
   </style>
 </head>
 <body>
